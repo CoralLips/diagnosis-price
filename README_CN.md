@@ -86,4 +86,4 @@ print(blind.regret, adapt.regret, adapt.policy[()].queries)
 
 运行源码测试可执行 `python -m pip install -e ".[test]"` 和 `python -B -m pytest -q`。安装 `release` 可选依赖后，执行 `python -B scripts/plot_release.py` 重画两张图。[发布核验表](RELEASE_CHECK.md)提供离线构建、独立安装后的测试及校验值。
 
-软件可引用 **Chengyi Liang，diagnosis_price 0.1.0**。论文引用预留为 **Chengyi Liang，*The Price of Diagnosis*，Paper 3 手稿**；取得经核验的公开版本和永久标识后补全。软件与随附示例采用 [MIT 许可](LICENSE)。
+软件可引用 **Chengyi Liang，diagnosis_price 0.1.0**。对应研究论文：**Chengyi Liang，*The Price of Diagnosis*，v1.3（Paper 3），[https://doi.org/10.5281/zenodo.24850738](https://doi.org/10.5281/zenodo.24850738)**。配套三部曲与前置论文：*Alignment Without a Dictionary* v1.1（Paper 4，[10.5281/zenodo.24850818](https://doi.org/10.5281/zenodo.24850818)）、*When to Invent a Concept* v1.1（Paper 5，[10.5281/zenodo.24850828](https://doi.org/10.5281/zenodo.24850828)）及 Paper 1（[10.5281/zenodo.24460714](https://doi.org/10.5281/zenodo.24460714)）。软件与随附示例采用 [MIT 许可](LICENSE)。
